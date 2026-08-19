@@ -1,0 +1,7 @@
+pandas>=2.2,<3
+numpy>=2.0,<3
+SQLAlchemy>=2.0,<3
+psycopg[binary]>=3.2,<4
+scikit-learn>=1.5,<2
+Faker>=30,<40
+pytest>=8,<9
